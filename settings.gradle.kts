@@ -12,6 +12,11 @@ pluginManagement {
             name = "MinecraftForge"
             url = uri("https://maven.minecraftforge.net/")
         }
+        maven("https://repo1.maven.org/maven2") {
+            content {
+                includeModule("org.jetbrains.kotlin", "kotlin-build-tools-compat")
+            }
+        }
         mavenCentral()
         gradlePluginPortal()
     }
@@ -19,6 +24,11 @@ pluginManagement {
 
 dependencyResolutionManagement {
     repositories {
+        maven("https://repo1.maven.org/maven2") {
+            content {
+                includeModule("org.jetbrains.kotlin", "kotlin-build-tools-compat")
+            }
+        }
         mavenCentral()
         maven {
             name = "Fabric"
