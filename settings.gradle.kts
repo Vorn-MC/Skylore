@@ -1,6 +1,6 @@
 pluginManagement {
     repositories {
-        // The runner cache can miss this artifact from repo.maven.apache.org.
+        // The runner cache can miss Kotlin artifacts from repo.maven.apache.org.
         val kotlinBuildToolsMirrors = listOf(
             "https://maven-central.storage-download.googleapis.com/maven2",
             "https://repo1.maven.org/maven2",
@@ -20,7 +20,7 @@ pluginManagement {
         kotlinBuildToolsMirrors.forEach { mirror ->
             maven(mirror) {
                 content {
-                    includeModule("org.jetbrains.kotlin", "kotlin-build-tools-compat")
+                    includeGroupAndSubgroups("org.jetbrains.kotlin")
                 }
             }
         }
@@ -31,7 +31,7 @@ pluginManagement {
 
 dependencyResolutionManagement {
     repositories {
-        // The runner cache can miss this artifact from repo.maven.apache.org.
+        // The runner cache can miss Kotlin artifacts from repo.maven.apache.org.
         val kotlinBuildToolsMirrors = listOf(
             "https://maven-central.storage-download.googleapis.com/maven2",
             "https://repo1.maven.org/maven2",
@@ -39,7 +39,7 @@ dependencyResolutionManagement {
         kotlinBuildToolsMirrors.forEach { mirror ->
             maven(mirror) {
                 content {
-                    includeModule("org.jetbrains.kotlin", "kotlin-build-tools-compat")
+                    includeGroupAndSubgroups("org.jetbrains.kotlin")
                 }
             }
         }
