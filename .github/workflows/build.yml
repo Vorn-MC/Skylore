@@ -15,7 +15,7 @@ jobs:
     with:
       java-version: "25"
       tasks: '[":core:test", ":fabric:build", ":neoforge:build", ":forge:build"]'
-      artifact-name: examplemod
+      artifact-name: skylore
       artifact-path: "**/build/libs/*.jar"
 
   horizon:
@@ -32,5 +32,5 @@ jobs:
   lint:
     uses: Vorn-MC/.github/.github/workflows/reusable-metadata-lint.yml@main
     with:
-      mod-id: examplemod
-      package-root: core/src/main/kotlin/dev/vornmc/examplemod
+      mod-id: skylore
+      package-root: core/src/main/kotlin/dev/vornmc/skylore

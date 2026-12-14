@@ -1,16 +1,16 @@
-package dev.vornmc.examplemod
+package dev.vornmc.skylore
 
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
 
-class ExampleCoreTest {
+class SkyloreCoreTest {
     @Test
     fun modIdIsStable() {
-        assertEquals("examplemod", ExampleCore.MOD_ID)
+        assertEquals("skylore", SkyloreCore.MOD_ID)
     }
 
     @Test
     fun greetingUsesModId() {
-        assertEquals("Hello from examplemod", ExampleCore.greeting())
+        assertEquals("Hello from skylore", SkyloreCore.greeting())
     }
 }

@@ -35,5 +35,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "examplemod"
+rootProject.name = "skylore"
 include(":core", ":fabric", ":neoforge", ":forge")

@@ -1,7 +1,7 @@
-id = "examplemod"
-name = "Example Mod"
+id = "skylore"
+name = "Skylore"
 version = "0.1.0"
-description = "A Vorn-MC multiloader mod template."
+description = "Regional weather, storms and wind for Minecraft."
 authors = ["VornMC"]
 license = "MIT"
 api = "0.2"

@@ -1,4 +1,4 @@
-pub const MOD_ID: &str = "examplemod";
+pub const MOD_ID: &str = "skylore";
 
 pub fn greeting() -> String {
     format!("Hello from {MOD_ID}")
@@ -10,11 +10,11 @@ mod tests {
 
     #[test]
     fn mod_id_is_stable() {
-        assert_eq!(MOD_ID, "examplemod");
+        assert_eq!(MOD_ID, "skylore");
     }
 
     #[test]
     fn greeting_uses_mod_id() {
-        assert_eq!(greeting(), "Hello from examplemod");
+        assert_eq!(greeting(), "Hello from skylore");
     }
 }

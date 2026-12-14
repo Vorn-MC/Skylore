@@ -1,27 +1,27 @@
 modLoader = "javafml"
 loaderVersion = "[66,)"
 license = "MIT"
-issueTrackerURL = "https://github.com/Vorn-MC/mod-template/issues"
+issueTrackerURL = "https://github.com/Vorn-MC/Skylore/issues"
 
 [[mods]]
-modId = "examplemod"
+modId = "skylore"
 version = "${version}"
-displayName = "Example Mod"
+displayName = "Skylore"
 authors = "VornMC"
 description = '''
-A Vorn-MC multiloader mod template.
+Regional weather, storms and wind for Minecraft.
 '''
-displayURL = "https://github.com/Vorn-MC/mod-template"
+displayURL = "https://github.com/Vorn-MC/Skylore"
 displayTest = "MATCH_VERSION"
 
-[[dependencies.examplemod]]
+[[dependencies.skylore]]
 modId = "forge"
 mandatory = true
 versionRange = "[66,)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.examplemod]]
+[[dependencies.skylore]]
 modId = "minecraft"
 mandatory = true
 versionRange = "[26.3,26.4)"
