@@ -1,0 +1,25 @@
+[versions]
+loader = "0.20.1"
+loom = "1.19-SNAPSHOT"
+fabric-api = "0.169.0+26.3"
+fabric-kotlin = "1.14.4+kotlin.2.5.0"
+kotlin = "2.5.0"
+junit = "5.11.4"
+moddev = "2.0.149"
+neoforge = "26.3.0.118"
+forgegradle = "7.0.42"
+forge = "26.3-66.1.11"
+
+[libraries]
+fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "loader" }
+fabric-api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric-api" }
+fabric-language-kotlin = { module = "net.fabricmc:fabric-language-kotlin", version.ref = "fabric-kotlin" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+
+[plugins]
+fabric-loom = { id = "net.fabricmc.fabric-loom", version.ref = "loom" }
+kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+moddev = { id = "net.neoforged.moddev", version.ref = "moddev" }
+forgegradle = { id = "net.minecraftforge.gradle", version.ref = "forgegradle" }

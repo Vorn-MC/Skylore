@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[66,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Vorn-MC/mod-template/issues"
+
+[[mods]]
+modId = "examplemod"
+version = "${version}"
+displayName = "Example Mod"
+authors = "VornMC"
+description = '''
+A Vorn-MC multiloader mod template.
+'''
+displayURL = "https://github.com/Vorn-MC/mod-template"
+displayTest = "MATCH_VERSION"
+
+[[dependencies.examplemod]]
+modId = "forge"
+mandatory = true
+versionRange = "[66,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.examplemod]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[26.3,26.4)"
+ordering = "NONE"
+side = "BOTH"

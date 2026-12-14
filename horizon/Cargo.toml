@@ -1,0 +1,13 @@
+[package]
+name = "examplemod-horizon"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Example Mod for Horizon (Minecraft 26.3, Rust)"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+log = "=0.4.34"

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "examplemod",
+  "version": "${version}",
+  "name": "Example Mod",
+  "description": "A Vorn-MC Fabric mod template.",
+  "authors": [
+    "VornMC"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Vorn-MC/mod-template",
+    "sources": "https://github.com/Vorn-MC/mod-template",
+    "issues": "https://github.com/Vorn-MC/mod-template/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      {
+        "value": "dev.vornmc.examplemod.fabric.ExampleModFabric",
+        "adapter": "kotlin"
+      }
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*"
+  }
+}
