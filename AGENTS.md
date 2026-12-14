@@ -1,6 +1,7 @@
-# AGENTS.md — Vorn-MC/mod-template
+# AGENTS.md — Vorn-MC/Skylore
 
-Multiloader mod template for Vorn-MC, written in Kotlin with Kotlin DSL and a Gradle version catalog. It targets Fabric, Forge, NeoForge and Horizon.
+Regional weather, storms and wind for Minecraft 26.3, built for Fabric, Forge
+and NeoForge with a shared Kotlin core.
 
 ## Organisation-wide instructions
 
@@ -17,11 +18,12 @@ This file only adds repository-specific details.
 
 | Path | Purpose |
 | --- | --- |
-| `core/` | Shared Kotlin code and unit tests |
-| `fabric/` | Fabric entrypoint and resources |
-| `neoforge/` | NeoForge entrypoint and resources |
-| `forge/` | Forge entrypoint and resources |
-| `horizon/` | Rust port scaffold |
+| `core/` | Loader-agnostic weather, wind, forecast and config code |
+| `fabric/` | Fabric entrypoint, networking and client rendering |
+| `neoforge/` | NeoForge entrypoint, networking and client rendering |
+| `forge/` | Forge entrypoint, networking and client rendering |
+| `horizon/` | Rust scaffold, not part of the initial weather scope |
+| `docs/plans/` | Implementation plans |
 | `gradle/libs.versions.toml` | Dependency and plugin versions |
 | `.github/workflows/build.yml` | Build and metadata lint callers |
 
@@ -34,6 +36,11 @@ cargo test --manifest-path horizon/Cargo.toml
 
 ## Rules
 
+- Keep the mod ID and data namespace `skylore`.
+- Keep the package root `dev.vornmc.skylore`.
+- Keep `core/` free of Minecraft and loader classes; simulation, wind, forecast and config belong there.
+- The server owns weather and wind state. Clients render and interpolate; they never decide gameplay outcomes.
+- Do not simulate weather per block or per tick. Use the coarse regional grid and update only near players.
 - Keep `gradle.properties` and `gradle/libs.versions.toml` in sync with the supported Minecraft and loader versions.
-- Keep the mod ID and data namespace `examplemod` unless a migration is planned.
+- Update `docs/plans/2026-12-14-skylore-implementation.md` when a phase or scope changes.
 - Do not commit `build/`, `run/`, `.gradle/` or IDE files.

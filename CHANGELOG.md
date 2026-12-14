@@ -9,4 +9,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Initial template.
+- Initial Skylore scaffold from `Vorn-MC/mod-template`.
+- Implementation plan for regional weather, wind and severe events.

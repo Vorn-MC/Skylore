@@ -1,30 +1,36 @@
-# Vorn-MC multiloader mod template
+# Skylore
 
-[![Loaders](https://img.shields.io/badge/Loaders-Fabric%20%2B%20Forge%20%2B%20NeoForge%20%2B%20Horizon-orange.svg?style=for-the-badge)](#version-support)
+[![Build](https://github.com/Vorn-MC/Skylore/actions/workflows/build.yml/badge.svg)](https://github.com/Vorn-MC/Skylore/actions/workflows/build.yml)
 [![Minecraft](https://img.shields.io/badge/Minecraft-26.3-3C8527.svg?style=for-the-badge)](#version-support)
+[![Loaders](https://img.shields.io/badge/Loaders-Fabric%20%2B%20Forge%20%2B%20NeoForge-orange.svg?style=for-the-badge)](#version-support)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
-A multiloader mod template for Vorn-MC. It uses a shared Kotlin `core`, one module per loader, a Gradle version catalog and the organisation's reusable CI workflows.
+Skylore is a regional weather and wind mod for Minecraft 26.3. It replaces the
+global vanilla weather with moving fronts, local precipitation, fog, storms and
+a wind field that affects travel, boats and elytra flight.
 
-## Using this template
+The project is at the scaffold stage. The implementation plan is in
+[`docs/plans/2026-12-14-skylore-implementation.md`](docs/plans/2026-12-14-skylore-implementation.md).
 
-1. Create a repository from this template.
-2. Replace `examplemod` with the mod ID and `dev.vornmc.examplemod` with `dev.vornmc.<modid>`.
-3. Rename `Example Mod` and update the loader metadata files, `README.md`, `AGENTS.md` and `CHANGELOG.md`.
-4. Update `gradle.properties` and `gradle/libs.versions.toml`.
-5. Add the mod to `Vorn-MC/.github` and `Vorn-MC/wikis`.
+## Design
+
+- Server-authoritative weather simulation on a coarse regional grid.
+- Client rendering for rain, snow, fog, clouds, lightning and wind.
+- Deterministic, seed-based fronts and gusts.
+- Gameplay effects are configurable and warned before they become dangerous.
+- No hard dependency on shaders, seasons mods or other weather mods.
 
 ## Modules
 
 | Path | Purpose |
 | --- | --- |
-| `core/` | Loader-agnostic Kotlin code and unit tests |
-| `fabric/` | Fabric entrypoint and resources |
-| `neoforge/` | NeoForge entrypoint and resources |
-| `forge/` | Forge entrypoint and resources |
-| `horizon/` | Rust port scaffold |
+| `core/` | Loader-agnostic weather, wind, forecast and config code |
+| `fabric/` | Fabric entrypoint, networking and client rendering |
+| `neoforge/` | NeoForge entrypoint, networking and client rendering |
+| `forge/` | Forge entrypoint, networking and client rendering |
+| `horizon/` | Rust scaffold, not part of the initial weather scope |
 
-## Version Support
+## Version support
 
 | Minecraft | Fabric | Forge | NeoForge | Horizon |
 | :--- | :---: | :---: | :---: | :---: |

@@ -1,10 +1,10 @@
 [package]
-name = "examplemod-horizon"
+name = "skylore-horizon"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
 publish = false
-description = "Example Mod for Horizon (Minecraft 26.3, Rust)"
+description = "Skylore for Horizon (Minecraft 26.3, Rust)"
 
 [lib]
 path = "src/lib.rs"

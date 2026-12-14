@@ -22,7 +22,7 @@ neoForge {
     }
 
     mods {
-        register("examplemod") {
+        register("skylore") {
             sourceSet(sourceSets.main.get())
             sourceSet(project(":core").sourceSets["main"])
         }

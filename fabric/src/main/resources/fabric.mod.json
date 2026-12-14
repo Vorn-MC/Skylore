@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "id": "examplemod",
+  "id": "skylore",
   "version": "${version}",
-  "name": "Example Mod",
-  "description": "A Vorn-MC Fabric mod template.",
+  "name": "Skylore",
+  "description": "Regional weather, storms and wind for Minecraft.",
   "authors": [
     "VornMC"
   ],
   "contact": {
-    "homepage": "https://github.com/Vorn-MC/mod-template",
-    "sources": "https://github.com/Vorn-MC/mod-template",
-    "issues": "https://github.com/Vorn-MC/mod-template/issues"
+    "homepage": "https://github.com/Vorn-MC/Skylore",
+    "sources": "https://github.com/Vorn-MC/Skylore",
+    "issues": "https://github.com/Vorn-MC/Skylore/issues"
   },
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
     "main": [
       {
-        "value": "dev.vornmc.examplemod.fabric.ExampleModFabric",
+        "value": "dev.vornmc.skylore.fabric.SkyloreFabric",
         "adapter": "kotlin"
       }
     ]
