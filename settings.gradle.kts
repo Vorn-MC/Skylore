@@ -12,6 +12,7 @@ pluginManagement {
             name = "MinecraftForge"
             url = uri("https://maven.minecraftforge.net/")
         }
+        maven("https://repo1.maven.org/maven2")
         mavenCentral()
         gradlePluginPortal()
     }
@@ -19,6 +20,7 @@ pluginManagement {
 
 dependencyResolutionManagement {
     repositories {
+        maven("https://repo1.maven.org/maven2")
         mavenCentral()
         maven {
             name = "Fabric"
